@@ -136,6 +136,7 @@ Links for general DB and uther useful resources:
 
 * [Fiat](https://github.com/P1kachu/talking-with-cars/blob/master/notes/fiat-500.txt) - 500.
 * Fiat 500L: [ID](https://github.com/VeryBusyBee/FiatMon/blob/master/Core/Inc/main.h) & [Payload](https://github.com/VeryBusyBee/FiatMon/blob/master/Core/Src/obd.cpp) - Model 500L.
+* [Fiat Ducato / Citroen Jumper / Peugeot Boxer X290](https://github.com/rene-o/x290-body-can) - Body CAN (50 kbit/s, 29-bit IDs): doors, key fob, lights, speed, rpm, fuel, odometer, cruise and more, with a listen-only ESP32 logger.
 
 
 ## Ford (Lincoln, Mercury)
