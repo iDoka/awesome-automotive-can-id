@@ -312,6 +312,7 @@ temporaly unsorted:
 ## Renault
 
 * [Renault](https://github.com/ashtorak/CanSeeNoiseGen/blob/main/src/zoe.cpp) - Zoe CAN ID.
+* [Renault 5 E-Tech](https://github.com/bchaintreuil/renault-5-e-tech-obd) - Electric, 2026: UDS PIDs of the eight 29-bit ECUs with the decodings known so far, and an inventory of the 11-bit ECUs.
 
 ## SAAB
 
